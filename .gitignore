@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Django
+backend/django_app/db.sqlite3
+backend/django_app/db.sqlite3-journal
+
+# Next.js / Node
+frontend/nextjs_app/node_modules/
+frontend/nextjs_app/.next/
+frontend/nextjs_app/out/
+frontend/nextjs_app/next-env.d.ts
+
+# Environment / OS
+.env
+.env.local
+.DS_Store
+Thumbs.db
