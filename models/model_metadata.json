@@ -1,0 +1,14 @@
+{
+  "model_name": "ETS Holt-Winters (mul, add, add)",
+  "seasonal_periods": 12,
+  "train_start": "2005-01-01",
+  "train_end": "2025-09-01",
+  "n_observations": 249,
+  "last_actual_price": 15750.0,
+  "test_metrics": {
+    "Model": "ETS Holt-Winters (mul,add,add)",
+    "MAE": 1119.0724902196753,
+    "RMSE": 1509.7489608424933,
+    "MAPE (%)": 8.821265406588667
+  }
+}
