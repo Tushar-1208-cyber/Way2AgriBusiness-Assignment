@@ -20,7 +20,7 @@ Way2Agribusiness_Internship_Assignment/
 ├── frontend/
 │   └── nextjs_app/                    # Next.js TypeScript forecast dashboard (port 3000)
 ├── models/
-│   ├── ets_price_forecaster.joblib    # Serialized ETS Holt-Winters production model
+│   ├── ets_price_forecaster.joblib    # Serialized ETS Holt-Winters model artifact (served via local prototype)
 │   └── model_metadata.json            # Model provenance & out-of-sample metrics
 ├── reports/
 │   ├── 01_historical_price_timeseries.png
