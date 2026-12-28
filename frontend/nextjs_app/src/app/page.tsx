@@ -136,7 +136,7 @@ export default function ForecastDashboardPage() {
             Way2Agribusiness — Commodity Price Forecast
           </h1>
           <p style={{ margin: 0, color: "#6b7280", fontSize: 14 }}>
-            Django + FastAPI + ETS Holt-Winters Production Integration
+            Django + FastAPI + ETS Holt-Winters Local Prototype Integration
           </p>
         </div>
         {forecast && (
